@@ -207,7 +207,7 @@ $(document).ready(function() {
 
     <link rel="profile" href="https://gmpg.org/xfn/11">
     <link rel="pingback" href="https://crane.grooni.com/xmlrpc.php">
-    <title>Best Multipurpose WordPress Theme 2020 – The Crane</title>
+    <title>✰ ChrisCode especialista en tecnología web - Porque innovar es avanzar ✰</title>
     <link rel="dns-prefetch" href="http://crane.grooni.com/">
     <link rel="dns-prefetch" href="http://fonts.googleapis.com/">
     <link rel="dns-prefetch" href="http://s.w.org/">
@@ -247,9 +247,9 @@ $(document).ready(function() {
     <link rel="pingback" href="xmlrpc.php">
     
     <meta name="robots" content="index, follow">
-<meta name="description" content="Brando is a completely modern, feature-rich, professionally designed, fully responsive and multipurpose onepage WordPress theme.">
-<meta name="keywords" content="WordPress, theme, CMS, agency, blog, bootstrap, creative, html5, multipurpose, onepage, art, photography, portfolio, responsive, resume, travel, architecture, restaurant, freelancer, personal, spa, beauty salon, corporate, wedding, landing page, tattoo, event landing page">
-<title>Brando Responsive &amp; Multipurpose OnePage WordPress Theme &#8211; Personal Resume / vCard</title>
+<meta name="description" content="Programador especializado en tecnologias Node/React, Php y .NET">
+<meta name="keywords" content="Programador, developer, devp, technodegy, tecnología, web, html, html5, php, javascript, c#, mysql, postgreSQL, heroku, vercel, aws, mongodb, desarrollador, venezolano, maracay, caracas, programador venezolano, christian programador, backend, frontend, fullstack, typescript">
+<title>✰ ChrisCode especialista en tecnología web - Porque innovar es avanzar ✰</title>
     
 <link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
 <link rel="alternate" type="application/rss+xml" title="Brando Responsive &amp; Multipurpose OnePage WordPress Theme &raquo; Feed" href="feed/index.html" />
@@ -358,8 +358,8 @@ body{color:#626262;}a{color:#626262;}a:hover{color:#272727;}i{color:#9a9a9a;}.wh
                                 <span class="icon-bar"></span>
                             </button>
                                                                                 <a class="navbar-brand section-link" href="#home">
-                                                                            <img alt="Brando Responsive &amp; Multipurpose OnePage WordPress Theme" src="imagen/logo2.png" class="logo" />
-                                                                            <img alt="Brando Responsive &amp; Multipurpose OnePage WordPress Theme" src="imagen/logo2.png" class="retina-logo"  style="top: -6px" />
+                                                                            <img alt="chris coder" src="imagen/Logo.png" class="logo" />
+                                                                            <img alt="chris coder" src="imagen/Logo.png" class="retina-logo" />
                                                                         </a>
                                             </div>
                     <div class="col-md-12 margin-fifteen-tb sm-no-margin navigation-menu-wrap">
@@ -370,10 +370,9 @@ body{color:#626262;}a{color:#626262;}a:hover{color:#272727;}i{color:#9a9a9a;}.wh
                             echo '<li id="menu-item-3078" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3078"><a href="?" class="section-link">Regresar</a></li>';
                         }else {
                             echo '<li id="menu-item-3078" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3078"><a href="#about" class="section-link">Acerca de mí</a></li>
-                            <li id="menu-item-3079" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3079"><a href="#portfolio" class="section-link">Portafolio</a></li>
                             <li id="menu-item-3080" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3080"><a href="#skills" class="section-link">Habilidades</a></li>
-                            <li id="menu-item-3079" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3079"><a href="#logros" class="section-link">Logros</a></li>
-                            <li id="menu-item-3081" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3081"><a href="#employment" class="section-link">Empleos</a></li>
+                            <li id="menu-item-3079" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3079"><a href="#portfolio" class="section-link">Portafolio</a></li>
+                            <li id="menu-item-3081" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3081"><a href="#employment" class="section-link">Experiencia</a></li>
                             <li id="menu-item-3082" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3082"><a href="#education" class="section-link">Estudios</a></li>';
                         }
                         ?>
@@ -388,8 +387,8 @@ body{color:#626262;}a{color:#626262;}a:hover{color:#272727;}i{color:#9a9a9a;}.wh
 </ul></div>                        </div>
                     </div>
                                                 <div class="col-md-12 margin-ten no-margin-lr sm-no-padding-left sidebar-nav-bottom sm-display-none" style="top: 90%;padding-top: -3%;position: fixed;width: 200px">
-                                <div id="custom_html-2" class="widget_text custom-widget widget_custom_html"><div class="textwidget custom-html-widget"><div class="footer-social margin-fifteen-top xs-margin-ten-top col-md-12 no-padding-lr"><a target="_blank" class="directpage enlace-off" href="#" rel="noopener noreferrer"><i class="fab fa-facebook-f icon"></i></a><a target="_blank" class="directpage enlace-off" href="#" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
-<a target="_blank" class="directpage enlace-off" href="#" rel="noopener noreferrer"><i class="fab fa-google-plus-g"></i></a><a target="_blank" class="directpage enlace-off" href="#" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a></div></div></div>                            </div>
+                                <div id="custom_html-2" class="widget_text custom-widget widget_custom_html"><div class="textwidget custom-html-widget"><div class="footer-social margin-fifteen-top xs-margin-ten-top col-md-12 no-padding-lr"><a target="_blank" class="directpage" href="https://wa.me/584124249751?text=Estoy%20interesad@%20en%20ponerme%20en%20contacto%20con%20el%20se%C3%B1or%20Christian%20Di%20Santo" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a><a target="_blank" class="directpage enlace-off" href="https://www.linkedin.com/in/christian-di-santo-2828a1225/" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+<a target="_blank" class="directpage" href="https://github.com/christianwx5/" rel="noopener noreferrer"><i class="fab fa-github"></i></a><a target="_blank" class="directpage" href="https://facebook.com/christness" rel="noopener noreferrer"><i class="fab fa-facebook-f icon"></i></a></div></div></div>                            </div>
                                     </div>
                 </div>
             </div>
@@ -410,20 +409,16 @@ if (isset($_REQUEST['num_proy'])){
         //Acerca de
         include ("about.html");
 
-        
-        
-
+        //Skill
+        include ("skills.html");
 
         //Portafolio
         include ("portafolio2.html");
 
         //include ("portafolio.php");
 
-        //Skill
-        include ("skills.html");
-
         //Logros
-        include ("logros.html");
+        // include ("logros.html");
    
         //Empleo
         include ("empleos.html");
@@ -456,21 +451,17 @@ if (isset($_REQUEST['num_proy'])){
 
                         if (isset($_REQUEST['num_proy'])){
                             echo ('<div class="footer-social position-relative top4">
-                            <a href="#"  rel="noopener noreferrer" class="enlace-off"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#"  rel="noopener noreferrer" class="enlace-off"><i class="fab fa-twitter"></i></a>
-                            <a href="#"  rel="noopener noreferrer" class="enlace-off"><i class="fab fa-google-plus-g"></i></a>
-                            <a href="#"  rel="noopener noreferrer" class="enlace-off"><i class="fab fa-dribbble"></i></a>
-                            <a href="#"  rel="nofollow noopener noreferrer" class="enlace-off"><i class="fab fa-youtube"></i></a>
-                            <a href="#"  rel="noopener noreferrer" class="enlace-off"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://wa.me/584124249751?text=Estoy%20interesad@%20en%20ponerme%20en%20contacto%20con%20el%20se%C3%B1or%20Christian%20Di%20Santo/" target="_blank" rel="noopener noreferrer" class=""><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://www.linkedin.com/in/christian-di-santo-2828a1225/" target="_blank" rel="noopener noreferrer" class=""><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/christianwx5/" target="_blank" rel="noopener noreferrer" class=""><i class="fab fa-github"></i></a>
+                            <a href="https://facebook.com/christness/" target="_blank" rel="noopener noreferrer" class=""><i class="fab fa-facebook-f"></i></a>
                             </div>');
                         }else {
                             echo ('<div class="footer-social position-relative top4">
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="enlace-off"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="enlace-off"><i class="fab fa-twitter"></i></a>
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="enlace-off"><i class="fab fa-google-plus-g"></i></a>
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="enlace-off"><i class="fab fa-dribbble"></i></a>
-                            <a href="#" target="_blank" rel="nofollow noopener noreferrer" class="enlace-off"><i class="fab fa-youtube"></i></a>
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="enlace-off"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://wa.me/584124249751?text=Estoy%20interesad@%20en%20ponerme%20en%20contacto%20con%20el%20se%C3%B1or%20Christian%20Di%20Santo/" target="_blank" rel="noopener noreferrer" class=""><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://www.linkedin.com/in/christian-di-santo-2828a1225/" target="_blank" rel="noopener noreferrer" class=""><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/christianwx5/" target="_blank" rel="noopener noreferrer" class=""><i class="fab fa-github"></i></a>
+                            <a href="https://facebook.com/christness/" target="_blank" rel="noopener noreferrer" class=""><i class="fab fa-facebook-f"></i></a>
                             </div>');
                         }
                         
@@ -483,7 +474,7 @@ if (isset($_REQUEST['num_proy'])){
 		</div>            </div>
                                         <div class="col-md-4 col-sm-3 col-xs-12 text-right xs-text-center xs-margin-ten-top">
                     <a href="#home" class="inner-link">
-                                                        <img src="imagen/logo2.png" alt="footer-logo"/>
+                                                        <img src="imagen/Logo.png" alt="footer-logo"/>
                                             </a>
                 </div>
                     </div>
