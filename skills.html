@@ -1,6 +1,46 @@
 ﻿<style>
-    .skills_porcentaje {
-        float: right;
+    .dddd::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+
+    .skills-meter {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .skills-meter li {
+        margin: 0 0 10px 0;
+    }
+
+    .skills-meter-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        line-height: 1.25;
+    }
+
+    .skills-meter-name {
+        display: inline-block;
+        max-width: 78%;
+    }
+
+    .skills-meter-percent {
+        white-space: nowrap;
+    }
+
+    .skills-meter-track {
+        height: 6px;
+        background: rgba(0, 0, 0, 0.1);
+        margin-top: 6px;
+        width: 90%;
+    }
+
+    .skills-meter-fill {
+        height: 6px;
     }
 </style>
 
@@ -9,7 +49,7 @@
 
 
     <div class="arreglar_margen container">
-        <div class="row">
+        <div class="row" style="display: flex; flex-wrap: wrap; row-gap: 40px;">
             <div class="wpb_column brando-column-container  vc_col-sm-12 vc_col-md-12 col-xs-mobile-fullwidth margin-seven-bottom xs-margin-ten-bottom"
                 data-front-class="brando-column-container  col-xs-mobile-fullwidth margin-seven-bottom xs-margin-ten-bottom">
                 <div class="vc-column-innner-wrapper">
@@ -24,13 +64,34 @@
                 data-front-class="brando-column-container  margin-four-bottom md-margin-six-bottom sm-margin-seven-bottom xs-margin-ten-bottom">
                 <div class="vc-column-innner-wrapper">
                     <div class="wpd-innner-wrapper">
-                        <div id="da" class="dddd">
+                        <div class="dddd">
                             <div
                                 class="col-lg-2 col-md-3 col-sm-2 col-xs-3 no-padding brando-remove-frontend-editor-top">
                                 <i class="icon-presentation icon-medium"></i></div>
                             <div class="col-lg-10 col-md-9 col-sm-10 col-xs-9 no-padding"><span
                                     class="display-block alt-font font-weight-700 text-uppercase black-text margin-two-bottom">Lenguajes de programación</span>
-                                <p class="width-90 xs-width-100">- Javascript &nbsp;&nbsp;&nbsp;&nbsp;(88%)<br />- Typescript &nbsp;&nbsp;&nbsp;&nbsp;(68%)<br />- C# &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (66%)<br />- Php &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(73%)<br />- Java &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(38%)</p>
+                                <ul class="skills-meter width-90 xs-width-100 alt-font">
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">JavaScript</span><span class="skills-meter-percent">88%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:88%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">TypeScript</span><span class="skills-meter-percent">68%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:68%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">C#</span><span class="skills-meter-percent">66%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:66%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">PHP</span><span class="skills-meter-percent">73%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:73%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Java</span><span class="skills-meter-percent">38%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:38%"></div></div>
+                                    </li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -40,14 +101,30 @@
                 data-front-class="brando-column-container  margin-four-bottom md-margin-six-bottom sm-margin-seven-bottom xs-margin-ten-bottom">
                 <div class="vc-column-innner-wrapper">
                     <div class="wpd-innner-wrapper">
-                        <div id="da" class="dddd">
+                        <div class="dddd">
                             <div
                                 class="col-lg-2 col-md-3 col-sm-2 col-xs-3 no-padding brando-remove-frontend-editor-top">
                                 <i class="icon-trophy icon-medium"></i></div>
                             <div class="col-lg-10 col-md-9 col-sm-10 col-xs-9 no-padding"><span
                                     class="display-block alt-font font-weight-700 text-uppercase black-text margin-two-bottom">Base de datos</span>
-                                <p class="width-90 xs-width-100">- MySQL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(82%)<br />- PostgreSQL &nbsp;&nbsp;(78%)<br />- SQLite &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(80%)<br />- MongoDB &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(42%)
-                                </p>
+                                <ul class="skills-meter width-90 xs-width-100 alt-font">
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">MySQL</span><span class="skills-meter-percent">82%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:82%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">PostgreSQL</span><span class="skills-meter-percent">78%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:78%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">SQLite</span><span class="skills-meter-percent">80%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:80%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">MongoDB</span><span class="skills-meter-percent">42%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:42%"></div></div>
+                                    </li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -57,13 +134,42 @@
                 data-front-class="brando-column-container  md-clear-both sm-clear-both margin-four-bottom md-margin-six-bottom sm-margin-seven-bottom xs-margin-ten-bottom">
                 <div class="vc-column-innner-wrapper">
                     <div class="wpd-innner-wrapper">
-                        <div id="da" class="dddd">
+                        <div class="dddd">
                             <div
                                 class="col-lg-2 col-md-3 col-sm-2 col-xs-3 no-padding brando-remove-frontend-editor-top">
                                 <i class="icon-hotairballoon icon-medium"></i></div>
                             <div class="col-lg-10 col-md-9 col-sm-10 col-xs-9 no-padding"><span
                                     class="display-block alt-font font-weight-700 text-uppercase black-text margin-two-bottom">Frameworks, librerías, y entornos de desarrollo</span>
-                                <p class="width-90 xs-width-100">- Node &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(88%)<br />- React &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(64%)<br />- ASP.NET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(10%)<br />- .NET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(35%)<br />- Express &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (90%)<br />- typeORM &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(28%)<br />- Nest &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(48%) </p>
+                                <ul class="skills-meter width-90 xs-width-100 alt-font">
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Node</span><span class="skills-meter-percent">88%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:88%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">React</span><span class="skills-meter-percent">64%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:64%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">ASP.NET</span><span class="skills-meter-percent">10%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:10%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">.NET</span><span class="skills-meter-percent">35%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:35%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Express</span><span class="skills-meter-percent">90%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:90%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">TypeORM</span><span class="skills-meter-percent">28%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:28%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Nest</span><span class="skills-meter-percent">48%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:48%"></div></div>
+                                    </li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -73,13 +179,26 @@
                 data-front-class="brando-column-container  clear-both md-clear-none md-margin-six-bottom sm-margin-seven-bottom xs-margin-ten-bottom">
                 <div class="vc-column-innner-wrapper">
                     <div class="wpd-innner-wrapper">
-                        <div id="da" class="dddd">
+                        <div class="dddd">
                             <div
                                 class="col-lg-2 col-md-3 col-sm-2 col-xs-3 no-padding brando-remove-frontend-editor-top">
                                 <i class="icon-lifesaver icon-medium"></i></div>
                             <div class="col-lg-10 col-md-10 col-sm-11 col-xs-9 no-padding"><span
                                     class="display-block alt-font font-weight-700 text-uppercase black-text margin-two-bottom">Repositorios</span>
-                                <p class="width-90 xs-width-100">- Git &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(64%)<br />- Github &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(44%)<br />- Bitbucket &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(40%)</p>
+                                <ul class="skills-meter width-90 xs-width-100 alt-font">
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Git</span><span class="skills-meter-percent">64%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:64%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">GitHub</span><span class="skills-meter-percent">44%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:44%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Bitbucket</span><span class="skills-meter-percent">40%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:40%"></div></div>
+                                    </li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -89,13 +208,30 @@
                 data-front-class="brando-column-container  md-clear-both xs-margin-ten-bottom">
                 <div class="vc-column-innner-wrapper">
                     <div class="wpd-innner-wrapper">
-                        <div id="da" class="dddd">
+                        <div class="dddd">
                             <div
                                 class="col-lg-2 col-md-3 col-sm-2 col-xs-3 no-padding brando-remove-frontend-editor-top">
                                 <i class="icon-scissors icon-medium"></i></div>
                             <div class="col-lg-10 col-md-9 col-sm-10 col-xs-9 no-padding"><span
                                     class="display-block alt-font font-weight-700 text-uppercase black-text margin-two-bottom">Servidores, Servicios cloud, PaaS y Serverless</span>
-                                <p class="width-90 xs-width-100">- Heroku &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(40%)<br />- Vercel &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(38%)<br />- AWS &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(22%)<br />- CPanel &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(74%)</p>
+                                <ul class="skills-meter width-90 xs-width-100 alt-font">
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Heroku</span><span class="skills-meter-percent">40%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:40%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Vercel</span><span class="skills-meter-percent">38%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:38%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">AWS</span><span class="skills-meter-percent">22%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:22%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">cPanel</span><span class="skills-meter-percent">74%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:74%"></div></div>
+                                    </li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -105,13 +241,46 @@
                 data-front-class="brando-column-container ">
                 <div class="vc-column-innner-wrapper">
                     <div class="wpd-innner-wrapper">
-                        <div id="da" class="dddd">
+                        <div class="dddd">
                             <div
                                 class="col-lg-2 col-md-3 col-sm-2 col-xs-3 no-padding brando-remove-frontend-editor-top">
                                 <i class="icon-tools icon-medium"></i></div>
                             <div class="col-lg-10 col-md-9 col-sm-10 col-xs-9 no-padding"><span
                                     class="display-block alt-font font-weight-700 text-uppercase black-text margin-two-bottom">Otras herramientas</span>
-                                <p class="width-90 xs-width-100">- Wordpress &nbsp;&nbsp;&nbsp;&nbsp;(31%)<br />- Unity 3D &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(40%)<br />- Photoshop &nbsp;&nbsp;&nbsp;&nbsp;(40%)<br />- JQuery &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(45%)<br />- Bootstrap &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(28%)<br />- Docker &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(18%)<br />- Atomic DS  &nbsp;&nbsp;&nbsp;&nbsp;(28%)<br />- Scrum &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(36%)<br /> </p>
+                                <ul class="skills-meter width-90 xs-width-100 alt-font">
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">WordPress</span><span class="skills-meter-percent">31%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:31%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Unity 3D</span><span class="skills-meter-percent">40%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:40%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Photoshop</span><span class="skills-meter-percent">40%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:40%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">jQuery</span><span class="skills-meter-percent">45%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:45%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Bootstrap</span><span class="skills-meter-percent">28%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:28%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Docker</span><span class="skills-meter-percent">18%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:18%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Atomic DS</span><span class="skills-meter-percent">28%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:28%"></div></div>
+                                    </li>
+                                    <li>
+                                        <div class="skills-meter-header"><span class="skills-meter-name">Scrum</span><span class="skills-meter-percent">36%</span></div>
+                                        <div class="skills-meter-track"><div class="skills-meter-fill bg-black" style="width:36%"></div></div>
+                                    </li>
+                                </ul>
                             </div>
                         </div>
                     </div>

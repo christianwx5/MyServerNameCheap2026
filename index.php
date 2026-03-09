@@ -136,10 +136,10 @@
 <script src="js/jquery-1.8.2.min.js" type="text/javascript"></script>
 <script type="text/javascript">
 
-$(document).ready(function() {
+    $(document).ready(function() {
     //alert('Has cambiado el tamaño de la ventana 2');
-    $("#brando-owl-slider7").css("min-height", "720px");
-        $("#brando-owl-slider7").css("max-height", "720px");
+    $("#brando-owl-slider7, #brando-owl-slider-home").css("min-height", "720px");
+        $("#brando-owl-slider7, #brando-owl-slider-home").css("max-height", "720px");
 
         $("#slider-imag").css("min-height", "720px");
         $("#slider-imag").css("max-height", "720px");
@@ -167,8 +167,8 @@ $(document).ready(function() {
         }
     $(window).resize(function() {
         //alert('Has cambiado el tamaño de la ventana');
-        $("#brando-owl-slider7").css("min-height", "720px");
-        $("#brando-owl-slider7").css("max-height", "720px");
+        $("#brando-owl-slider7, #brando-owl-slider-home").css("min-height", "720px");
+        $("#brando-owl-slider7, #brando-owl-slider-home").css("max-height", "720px");
 
         $("#slider-imag").css("min-height", "720px");
         $("#slider-imag").css("max-height", "720px");
@@ -404,7 +404,7 @@ if (isset($_REQUEST['num_proy'])){
     include ("proyectos.php");
 }else {
 
-        //include ("home.html"); 
+        // include ("home.html"); 
 
         //Acerca de
         include ("about.html");
